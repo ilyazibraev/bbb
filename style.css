@@ -1,0 +1,46 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+   /* max-width: 900px;  
+
+   /* 900-1300 */
+  
+   margin: 0 auto;
+
+} 
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+gap: 40px;
+}
+@media (max-whith)
+.cards {
+
+}
+.col-8 {
+    width: 66.66666%;
+}
+.col-4 {
+    width: 33.33333%;
+}
+.col-3 {
+    width: 25%;
+}
+
+@media (max-width: 431px) {
+    .col-8 {
+        width: 100%;
+    }
+    .col-4 {
+        width: 100%;
+    }
+    .col-3 {
+        width: 50%;
+    }
+}
+
+
